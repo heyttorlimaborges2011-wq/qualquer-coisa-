@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Criar Conta | Studio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #111111, #000000 60%);
+      color: #e6e6e6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      background: rgba(255,255,255,.03);
+      border: 1px solid rgba(198,166,100,.2);
+      backdrop-filter: blur(16px);
+      padding: 40px 35px;
+      border-radius: 22px;
+      width: 100%;
+      max-width: 380px;
+      box-shadow: 0 0 40px rgba(198,166,100,.25);
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 25px;
+      background: linear-gradient(90deg, #c6a664, #f3e2b3);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(198,166,100,.25);
+      background: rgba(0,0,0,.5);
+      color: #fff;
+      outline: none;
+      font-size: 14px;
+    }
+
+    input::placeholder {
+      color: #bdbdbd;
+    }
+
+    input:focus {
+      border-color: #c6a664;
+      box-shadow: 0 0 10px rgba(198,166,100,.4);
+    }
+
+    button {
+      width: 100%;
+      margin-top: 10px;
+      padding: 14px;
+      border-radius: 50px;
+      border: none;
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+      background: linear-gradient(90deg, #c6a664, #f3e2b3);
+      color: #000;
+      box-shadow: 0 0 25px rgba(198,166,100,.45);
+      transition: .3s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 45px rgba(198,166,100,.8);
+    }
+
+    .links {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 14px;
+      color: #cfcfcf;
+    }
+
+    .links a {
+      color: #f3e2b3;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    .assinatura {
+      margin-top: 25px;
+      text-align: center;
+      font-size: 12px;
+      color: #bdbdbd;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Criar Conta</h2>
+
+    <input type="text" placeholder="Nome completo">
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Senha">
+    <input type="password" placeholder="Confirmar senha">
+
+    <button>Criar Conta</button>
+
+    <div class="links">
+      Já tem uma conta?
+      <a href="login.html">Entrar</a>
+    </div>
+
+    <div class="assinatura">
+      © 2026 Studio
+    </div>
+  </div>
+
+</body>
+</html>

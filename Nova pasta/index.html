@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio | Soluções Digitais</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #111111, #000000 60%);
+      color: #e6e6e6;
+    }
+
+    /* ===== ANIMAÇÕES AO ROLAR ===== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.9s ease;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .delay-1 { transition-delay: .2s; }
+    .delay-2 { transition-delay: .4s; }
+    .delay-3 { transition-delay: .6s; }
+
+    /* ===== HEADER ===== */
+    header {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(10px);
+      background: rgba(0,0,0,.75);
+      border-bottom: 1px solid rgba(198,166,100,.2);
+    }
+
+    nav {
+      max-width: 1200px;
+      margin: auto;
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, #c6a664, #f3e2b3, #a8893c);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    nav a {
+      margin-left: 24px;
+      text-decoration: none;
+      color: #cccccc;
+      transition: .3s;
+    }
+    nav a:hover { color: #c6a664; }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      background: linear-gradient(90deg, #c6a664, #f3e2b3);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #cfcfcf;
+      margin-bottom: 40px;
+    }
+
+    .btn {
+      padding: 14px 40px;
+      border-radius: 50px;
+      background: linear-gradient(90deg, #c6a664, #f3e2b3);
+      color: #000;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 0 25px rgba(198,166,100,.45);
+      transition: .3s;
+    }
+    .btn:hover {
+      transform: scale(1.07);
+      box-shadow: 0 0 45px rgba(198,166,100,.8);
+    }
+
+    /* ===== SEÇÕES ===== */
+    section {
+      max-width: 1200px;
+      margin: auto;
+      padding: 100px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2.4rem;
+      margin-bottom: 60px;
+      background: linear-gradient(90deg, #c6a664, #f3e2b3);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255,255,255,.03);
+      border: 1px solid rgba(198,166,100,.2);
+      border-radius: 22px;
+      padding: 40px 30px;
+      backdrop-filter: blur(14px);
+      transition: .4s;
+    }
+    .card:hover {
+      transform: translateY(-12px);
+      box-shadow: 0 0 40px rgba(198,166,100,.35);
+    }
+
+    .card h3 {
+      color: #f3e2b3;
+      margin-bottom: 12px;
+      font-size: 1.4rem;
+    }
+
+    .card p { color: #d0d0d0; }
+
+    ul li {
+      margin-bottom: 14px;
+      color: #d8d8d8;
+      list-style: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #000;
+      border-top: 1px solid rgba(198,166,100,.2);
+      color: #bdbdbd;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Studio</div>
+ <div class="nav-buttons">
+  <a href="login.html" class="nav-login">Login</a>
+  <a href="criar-conta.html" class="nav-criar">Criar Conta</a>
+</div>
+  </nav>
+</header>
+
+<section class="hero reveal active">
+  <div>
+    <h1>Luxo, Tecnologia e Resultado</h1>
+    <p>Soluções digitais premium para marcas exigentes.</p>
+    <a href="#Serviços" class="btn">Iniciar Pesquiza</a>
+  </div>
+</section>
+
+<section id="sobre" class="reveal">
+  <h2>Quem Somos</h2>
+  <p style="text-align:center; max-width:700px; margin:auto;">
+    Criamos experiências digitais sofisticadas, combinando design de alto padrão com tecnologia moderna.
+  </p>
+</section>
+
+<section id="servicos">
+  <h2 class="reveal">Nossos Serviços</h2>
+  <div class="cards">
+   <div class="card reveal delay-1">
+  <h3>Assinatura Premium</h3>
+  <p>Pesquisas rápidas e refinadas.</p>
+  <br>
+  <a href="assinatura.html" class="btn">Ver Planos</a>
+</div>
+    <div class="card reveal delay-2">
+      <h3>Landing Pages</h3>
+      <p>Design elegante focado em conversão.</p>
+    </div>
+    <div class="card reveal delay-3">
+      <h3>Inteligência Artificial</h3>
+      <p>Soluções modernas com IA.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>Como Trabalhamos</h2>
+  <ul style="text-align:center;">
+    <li>Estratégia personalizada</li>
+    <li>Design sofisticado</li>
+    <li>Desenvolvimento otimizado</li>
+    <li>Testes rigorosos</li>
+    <li>Suporte contínuo</li>
+  </ul>
+  
+      </section>
+
+<section id="contato" class="reveal">
+  <h2>Contato</h2>
+  <div style="text-align:center;">
+     <a href="mailto:heyttor.lima.borges2011@gmail.com" class="btn">Enviar Email</a>
+   
+
+    
+	
+   <a href="https://wa.me/5511918361894" class="btn">WhatsApp</a>
+	
+  </div>
+          </section>
+
+<footer>
+  © 2026 Studio — Todos os direitos reservados
+</footer>
+
+<script>
+  const items = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => e.isIntersecting && e.target.classList.add('active'));
+  }, { threshold: 0.15 });
+  items.forEach(i => observer.observe(i));
+</script>
+
+</body>
+</html>

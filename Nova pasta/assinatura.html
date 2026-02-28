@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assinatura Premium | Studio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #111111, #000000 65%);
+      color: #e6e6e6;
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      border-bottom: 1px solid rgba(198,166,100,.25);
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      background: linear-gradient(90deg, #c6a664, #f3e2b3);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    p {
+      color: #cfcfcf;
+      font-size: 1.1rem;
+      margin-bottom: 40px;
+    }
+
+    .plans {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .plan {
+      background: rgba(255,255,255,.03);
+      border: 1px solid rgba(198,166,100,.25);
+      border-radius: 22px;
+      padding: 35px 25px;
+      backdrop-filter: blur(14px);
+      transition: .4s;
+    }
+
+    .plan:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 40px rgba(198,166,100,.35);
+    }
+
+    .plan h3 {
+      color: #f3e2b3;
+      margin-bottom: 15px;
+      font-size: 1.4rem;
+    }
+
+    .price {
+      font-size: 2rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      list-style: none;
+      margin-bottom: 30px;
+    }
+
+    ul li {
+      margin-bottom: 12px;
+      color: #d8d8d8;
+    }
+
+    .btn {
+      padding: 14px 36px;
+      border-radius: 50px;
+      background: linear-gradient(90deg, #c6a664, #f3e2b3);
+      color: #000;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 0 25px rgba(198,166,100,.45);
+      transition: .3s;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 45px rgba(198,166,100,.8);
+    }
+
+    .back {
+      display: block;
+      margin-top: 50px;
+      color: #c6a664;
+      text-decoration: none;
+      font-size: .95rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Assinatura Premium</h1>
+</header>
+
+<section>
+  <p>Tenha acesso a recursos exclusivos, suporte prioritário e soluções digitais avançadas.</p>
+
+  <div class="plans">
+    <div class="plan">
+      <h3>Mensal</h3>
+      <div class="price">R$ 49</div>
+      <ul>
+        <li>Pesquisas ilimitadas</li>
+        <li>Suporte prioritário</li>
+        <li>Atualizações constantes</li>
+      </ul>
+      <a href="#" class="btn">Assinar</a>
+    </div>
+
+    <div class="plan">
+      <h3>Anual</h3>
+      <div class="price">R$ 499</div>
+      <ul>
+        <li>Tudo do plano mensal</li>
+        <li>2 meses grátis</li>
+        <li>Atendimento VIP</li>
+      </ul>
+      <a href="#" class="btn">Assinar</a>
+    </div>
+  </div>
+
+  <a href="index.html" class="back">← Voltar para o site</a>
+</section>
+
+</body>
+</html>
